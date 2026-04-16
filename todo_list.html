@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>투두리스트</title>
+        <link rel="stylesheet" href="todo_list.css" />
+    </head>
+    <body>
+        <div class="todo-container">
+            <h1>오늘의 할 일 📝</h1>
+
+            <div class="input-group text-group">
+                <input type="text" id="taskInput" placeholder="새로운 할 일을 입력하세요..." />
+            </div>
+
+            <div class="input-group date-group">
+                <input type="datetime-local" id="dateInput" />
+                <button id="addButton">추가</button>
+            </div>
+
+            <ul id="todoList"></ul>
+        </div>
+
+        <script src="todo_list.js"></script>
+    </body>
+</html>
